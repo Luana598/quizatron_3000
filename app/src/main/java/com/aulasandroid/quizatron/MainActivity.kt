@@ -29,7 +29,7 @@ class MainActivity : ComponentActivity() {
 
                     NavHost(
                         navController = navController,
-                        startDestination = "resultado"
+                        startDestination = "home"
                     ){
                         composable("home"){ telaInicial(navController)}
                         composable("quiz"){ telaQuiz(navController) }
