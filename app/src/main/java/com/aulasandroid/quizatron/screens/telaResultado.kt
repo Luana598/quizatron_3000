@@ -25,7 +25,8 @@ import androidx.navigation.NavController
 import com.aulasandroid.quizatron.R
 
 @Composable
-fun telaResultado(navController: NavController) {
+fun telaResultado(navController: NavController,
+                  points: Int) {
 
     Column(
         modifier = Modifier.fillMaxSize()
@@ -63,7 +64,7 @@ fun telaResultado(navController: NavController) {
         }
 
         Text(
-            text = "Você acertou 1 de 3 perguntas!",
+            text = "Você acertou $points de 3 perguntas!",
             fontWeight = FontWeight.Bold
         )
 
